@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TableFlow Monorepo</title>
+  <style>
+    :root {
+      --brand-accent: #ec4899;
+      --brand-primary: #2563eb;
+      --text-primary: #0f172a;
+      --surface-background: #f8fafc;
+    }
+    body {
+      margin: 0;
+      font-family: system-ui, sans-serif;
+      background: var(--surface-background);
+      color: var(--text-primary);
+    }
+    .site-header {
+      background: var(--brand-primary);
+      color: var(--surface-background);
+      padding: 1.5rem 0;
+      text-align: center;
+      font-size: 2rem;
+      font-family: system-ui, sans-serif;
+      letter-spacing: 0.02em;
+      font-weight: 700;
+    }
+    .hero-section {
+      background: var(--brand-accent);
+      color: var(--surface-background);
+      padding: 3rem 1rem 2rem 1rem;
+      text-align: center;
+    }
+    .hero-title {
+      font-size: 2.5rem;
+      font-family: system-ui, sans-serif;
+      font-weight: 700;
+      margin-bottom: 1rem;
+      color: var(--surface-background);
+    }
+    .hero-desc {
+      font-size: 1.25rem;
+      margin-bottom: 2rem;
+      color: var(--surface-background);
+      font-family: system-ui, sans-serif;
+    }
+    .primary-button {
+      background: var(--brand-primary);
+      color: var(--surface-background);
+      border: none;
+      border-radius: 0.375rem;
+      padding: 0.75rem 2rem;
+      font-size: 1.1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s;
+      font-family: system-ui, sans-serif;
+    }
+    .primary-button:hover {
+      background: var(--brand-accent);
+    }
+    .footer-section {
+      background: var(--surface-background);
+      color: var(--text-primary);
+      text-align: center;
+      padding: 1.5rem 0 1rem 0;
+      font-size: 1rem;
+      border-top: 1px solid #e5e7eb;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    TableFlow Monorepo
+  </header>
+  <main>
+    <section class="hero-section">
+      <div class="hero-title">Welcome to TableFlow</div>
+      <div class="hero-desc">
+        Genesis: Scaffolded deterministic monorepo topology.<br>
+        Your fullstack journey starts here.
+      </div>
+      <button class="primary-button">Get Started</button>
+    </section>
+  </main>
+  <footer class="footer-section">
+    &copy; 2026 TableFlow. All rights reserved.
+  </footer>
+</body>
+</html>
