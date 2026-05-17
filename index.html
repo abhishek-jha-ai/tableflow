@@ -10,6 +10,7 @@
       --brand-primary: #2563eb;
       --text-primary: #0f172a;
       --surface-background: #f8fafc;
+      --surface-border: #f8fafc; /* fallback to surface-background for border */
     }
     body {
       margin: 0;
@@ -67,7 +68,7 @@
       text-align: center;
       padding: 1.5rem 0 1rem 0;
       font-size: 1rem;
-      border-top: 1px solid #e5e7eb;
+      border-top: 1px solid var(--surface-border);
       margin-top: 2rem;
     }
   </style>
